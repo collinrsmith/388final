@@ -1,0 +1,30 @@
+{% extends "header.html" %} {% block content %}
+{% if error %}
+    <b class="text-red-400" role="alert">
+        {{ error }}
+    </b>
+{% endif %}
+<div class="container mx-auto w-full md:w-2/3 lg:w-1/3">
+    {# User's Profile Picture #}
+    {% if image %}
+        <img class="rounded-2xl" src="data:image/png;base64,{{image}}" alt="image">
+    {% endif %}
+        {# TODO: Indicate which user's reviews we're looking at #}
+    <strong class="flex justify-center">{{name}}'s Page</strong><br/>
+
+</div>
+<div class="container mx-auto w-full md:w-2/3 lg:w-1/3">
+    {# TODO: Show all reviews made by the user #}
+    {% if reviews %}
+        {% for review in reviews %}
+            <span>
+                <h3>{{review.movie_title}} -- <em>{{review.date}}</em></h3>
+                <hr>
+                <p>{{review.content}}</p>
+                <br/>
+            </span>
+        {% endfor %}
+    {% endif %}
+
+</div>
+{% endblock %}

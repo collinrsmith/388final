@@ -1,0 +1,6 @@
+{% extends "header.html" %} {% block content %}
+<title>Not Found</title>
+<h1 class="flex justify-center"><strong>Page not found</strong></h1><br/>
+<p>Sorry, that page does not exist!</p>
+<a href="{{ url_for('movies.index') }}"><em>[Click here to return to the main menu.]</em></a>
+{% endblock %}

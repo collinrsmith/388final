@@ -1,5 +1,7 @@
 Project Title: Expanded Project 4
+
 Team Member: Collin Smith
+
 Overview: This expansion adds the ability to view and write replies to movie reviews. They exist in collapsible threads and users
 must be logged in to post replies.
 
